@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Mi Cuerpo Está Protegido</title>
+<link rel="stylesheet" href="style.css" />
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div id="game">
+    <!-- Escena 1: Inicio -->
+    <section class="scene active" id="scene1">
+      <div class="clouds"><span></span><span></span><span></span></div>
+      <h1 class="title">Mi Cuerpo Está <span>Protegido</span> 💉</h1>
+      <div class="characters">
+        <img src="gato-bigotes.png" alt="Gato Bigotes" class="char bounce" />
+        <img src="mono-sebastian.png" alt="Mono Sebastián" class="char swing" />
+      </div>
+      <div class="bubble">
+        <p>¡Hola amiguito! Soy <b>Sebastián</b> y él es <b>Bigotes</b>. ¡Hoy vamos al hospital para que Bigotes reciba sus vacunas y crezca fuerte y sano!</p>
+      </div>
+      <button class="btn" onclick="goScene(2)">¡Vamos al Hospital! 🏥</button>
+    </section>
+
+    <!-- Escena 2: Juego del Hospital -->
+    <section class="scene" id="scene2">
+      <h2>🏥 Hospital de los Animalitos</h2>
+      <p class="instr">Ayuda a Bigotes: toca cada <b>💉 vacuna</b> para protegerlo. ¡Cuidado con los <b>🦠 microbios</b>!</p>
+      <div class="hospital">
+        <div class="patient">
+          <img src="gato-bigotes.png" alt="Bigotes" id="patient" />
+          <div class="shield" id="shield">🛡️</div>
+        </div>
+        <div class="stats">
+          <div>Vacunas: <span id="score">0</span> / 5</div>
+          <div>Vidas: <span id="lives">❤️❤️❤️</span></div>
+        </div>
+      </div>
+      <div class="playfield" id="playfield"></div>
+    </section>
+
+    <!-- Escena 3: Final -->
+    <section class="scene" id="scene3">
+      <div class="confetti"></div>
+      <h2 id="endTitle">¡Bigotes está protegido! 🎉</h2>
+      <div class="characters">
+        <img src="gato-bigotes.png" alt="Bigotes" class="char bounce" />
+        <img src="mono-sebastian.png" alt="Sebastián" class="char swing" />
+      </div>
+      <div class="bubble">
+        <p id="endMsg">¡Muy bien! Gracias a las vacunas, Bigotes crecerá sano y fuerte. Recuerda: <b>las vacunas nos cuidan y nos protegen</b> de las enfermedades. ¡Tú también cumple tu esquema de vacunación! 💪💉</p>
+      </div>
+      <button class="btn" onclick="restart()">Jugar de nuevo 🔄</button>
+    </section>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
